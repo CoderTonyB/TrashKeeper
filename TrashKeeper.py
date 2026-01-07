@@ -1,6 +1,6 @@
 # Measure the distance from the top of the trash can to the ground
 def measure_internal_height():
-    return 32  # sample for testing, will be determined by sensor in real implementation
+    return 36  # sample for testing, will be determined by sensor in real implementation
 
 
 # Check if the intenal bin is in place.  This will use a hall effect sensor in real implementation
